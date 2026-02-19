@@ -1,0 +1,10 @@
+PyQt5>=5.15
+Pillow>=10.0
+rembg>=2.0
+pdf2docx>=0.5
+docx2pdf>=0.1
+pytube>=15.0
+youtube_dl>=2021.12.17
+pytest>=7.0
+flake8>=6.0
+mypy>=1.0
